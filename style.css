@@ -1,0 +1,115 @@
+section{
+             border: 2px solid;
+            width: 45%;
+            margin-left: 25%;
+          
+        }
+        h2{
+            background-color: lightgray;
+            text-align: center;
+            padding:10px;
+    
+        }
+        h3{
+            color: red;
+            padding: 0px;
+        }
+        ul{
+            color: red;
+        }
+        .ide{
+            margin-right: 35%;
+        }
+        option{
+            margin-left: 50px;
+        }
+        .idee{
+            margin-right: 37%;
+        }
+        #SELECE2{
+           background-color: lightgray;
+        }
+        div{
+            padding: 10px;
+        }
+    
+     .idee1{
+        margin-right: 37%;
+     }
+     .SAISIR1{
+        width: 37%;
+     }
+.idee2{
+        margin-right: 50%;
+     }
+     .SAISIR2{
+        width: 37%;
+     }
+.idee3{
+        margin-right: 46.5%;
+     }
+     .SAISIR3{
+        width: 37.5%;
+     }
+.idee4{
+        margin-right: 39.5%;
+     }
+     .SAISIR4{
+        width: 37.5%;
+     }
+
+     .idee5{
+        margin-right: 39.5%;
+     }
+     .SAISIR5{
+        width: 38.5%;
+     }
+     .idee6{
+        margin-right: 48%;
+     }
+     .SAISIR6{
+        width: 38.5%;
+     }
+.idee7{
+        margin-right: 45.55%;
+     }
+     .SAISIR7{
+        width: 39%;
+     }
+.idee1{
+        margin-right: 37%;
+     }
+     .SAISIR1{
+        width: 37%;
+     }
+    #id1{
+        background-color: rgb(101, 190, 218);
+        border-radius: 2px solid rgb(101, 190, 218) ;
+    }
+    #id2{
+        background-color: green;
+    }
+    #id3{
+        background-color: red;
+    }
+     #btnss{
+         margin-top: 0px;
+            padding: 5%; 
+            display: flex;
+            justify-content: center;
+     }
+       button{
+            color: white;
+            padding: 5px;
+            border-radius: 3px;
+       }
+       /* la couleur du fond change lorsque le curseur se deplace sur le champ des divisions */
+       .divinput:hover{
+        background-color: lightblue;
+       }
+       /* la mise en forme s'applique lorsque le curseur se positionne à l'interieur  dans le champs de saisie*/
+       input:focus{
+        box-shadow: 5px 5px 5px;
+        border: 1px solid;
+        border-radius: 5px;
+       }
